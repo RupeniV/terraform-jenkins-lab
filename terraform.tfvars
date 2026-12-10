@@ -1,0 +1,7 @@
+aws_region    = "ap-south-1"
+ami_id        = "ami-02254f23edf01d2b6"
+vpc_id        = "vpc-027170ff444848f43"
+subnet_id     = "subnet-0748de13b0abb3b77"
+instance_type = "t3.micro"
+instance_name = "Terraform-Jenkins-EC2"
+bucket_name   = "terraform-jenkins-demo"
