@@ -9,7 +9,7 @@ pipeline {
                description: 'Terraform operation')
     }
     environment {
-        AWS_DEFAULT_REGION = 'ap-south-1'
+        AWS_DEFAULT_REGION = 'ap-southeast-2'
         TF_IN_AUTOMATION = 'true'
         TF_INPUT = 'false'
         TF_STATE = '/var/lib/jenkins/terraform-state/terraform-jenkins-lab/terraform.tfstate'
