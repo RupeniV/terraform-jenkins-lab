@@ -1,4 +1,4 @@
-aws_region    = "ap-south-1"
+aws_region    = "ap-southeast-2"
 ami_id        = "ami-02254f23edf01d2b6"
 vpc_id        = "vpc-027170ff444848f43"
 subnet_id     = "subnet-0748de13b0abb3b77"
