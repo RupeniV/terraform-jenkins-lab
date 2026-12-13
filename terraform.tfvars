@@ -1,7 +1,7 @@
 aws_region    = "us-east-1"
 ami_id        = "ami-077b05da33b42e8ba"
 vpc_id        = "vpc-066d65bd29bd5c66f"
-subnet_id     = "subnet-09b927b3d9fbe7ffb"
+subnet_id     = "subnet-0db34e66109460e09"
 instance_type = "t3.micro"
 instance_name = "Terraform-Jenkins-Production"
 bucket_name   = "terraform-jenkins--1797160840"
